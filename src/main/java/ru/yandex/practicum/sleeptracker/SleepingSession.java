@@ -14,6 +14,7 @@ public record SleepingSession(LocalDateTime start, LocalDateTime end, Quality qu
         GOOD, NORMAL, BAD
     }
 
+
     public SleepingSession {
         if (!end.isAfter(start)) {
             throw new IllegalArgumentException("Пробуждение должно быть позже засыпания");
